@@ -1,0 +1,2 @@
+[![make.fun](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun) [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/novananda-alif/makefun-restart-popup/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/novananda-alif/makefun-restart-popup/reward.svg)](https://make.fun)
+# restart-popup
